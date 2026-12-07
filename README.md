@@ -44,3 +44,6 @@ class.
 CUB-200-2011: https://www.vision.caltech.edu/datasets/cub_200_2011/
 (non-commercial research and educational use only). Data and cached
 features are not stored in this repo.
+Regularisation C was checked on a held-out validation split
+(C in {10, 100, 1000}); validation accuracy changed by under
+2 points, so C=10 is used throughout.
