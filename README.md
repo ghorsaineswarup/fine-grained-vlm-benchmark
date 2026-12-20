@@ -47,3 +47,5 @@ features are not stored in this repo.
 Regularisation C was checked on a held-out validation split
 (C in {10, 100, 1000}); validation accuracy changed by under
 2 points, so C=10 is used throughout.
+
+logistic regression with C=10 (checked on a held-out validation split; accuracy changed by under 2 points across C = 10, 100, 1000).
